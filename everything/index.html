@@ -153,7 +153,7 @@
     { t: "Two Snips Later", b: "dgc", src: SITE + "videos/DGC_Two_Snips_Later.mp4", p: SITE + "posters/DGC_Two_Snips_Later.jpg", o: "v", tag: "32s" },
     { t: "VIP — Very Important Pup", b: "dgc", src: SITE + "videos/DGC_VIP_Very_Important_Pup.mp4", p: SITE + "posters/DGC_VIP_Very_Important_Pup.jpg", o: "w", tag: "28s" },
     { t: "Why Dogs Need Grooming (documentary)", b: "dgc", src: SITE + "videos/DGC_Why_Dogs_Need_Grooming.mp4", p: SITE + "posters/DGC_Why_Dogs_Need_Grooming.jpg", o: "w", tag: "3:00" },
-    { t: "Thriller Miller Racing #46 Commercial", b: "tmr", src: SITE + "videos/Thriller_Miller_46.mp4", p: SITE + "posters/Thriller_Miller_46.jpg", o: "v", tag: "31s" },
+    { t: "Thriller Miller Racing #46 Commercial", b: "tmr", src: SITE + "videos/Thriller_Miller_46.mp4?v=garage1", p: SITE + "posters/Thriller_Miller_46.jpg", o: "v", tag: "31s" },
     { t: "How Quads Were Born (documentary)", b: "tmr", src: SITE + "videos/TMR46_How_Quads_Were_Born.mp4", p: SITE + "posters/TMR46_How_Quads_Were_Born.jpg", o: "w", tag: "2:53" },
     // Real shop footage spots
     { t: "Dust Mop Mode Makeover", b: "dgc", f: "dgc-dust-mop-makeover", o: "v", tag: "19s" },
@@ -337,7 +337,7 @@
 
   h += '<section class="group" data-group="videos"><h2 class="gt">Videos <small>' + V.length + '</small></h2><div class="grid">';
   V.forEach(function (v) {
-    var src = v.src || ("videos/" + v.f + ".mp4");
+    var src = v.src || ("videos/" + v.f + ".mp4" + (v.f.indexOf("tmr-")===0 ? "?v=garage1" : ""));
     var p = v.p || ("posters/" + v.f + ".jpg");
     h += '<article class="card ' + v.b + '" data-brand="' + v.b + '">' +
       '<div class="media' + (v.o === "w" ? " wide" : "") + '">' +
