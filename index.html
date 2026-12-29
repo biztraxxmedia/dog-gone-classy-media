@@ -53,6 +53,9 @@
       .grid-dgc { grid-template-columns: minmax(0, 340px) minmax(0, 720px); align-items: start; gap: 28px; }
       .grid-games { grid-template-columns: minmax(0, 360px) minmax(0, 640px); align-items: start; gap: 28px; }
     }
+    .everything-link { display: flex; align-items: center; justify-content: center; gap: 10px; max-width: 560px; margin: 0 auto 40px; padding: 16px 20px; border-radius: 14px; background: linear-gradient(135deg, var(--purple-deep), var(--purple)); color: #fff; text-decoration: none; font-weight: 800; font-size: clamp(17px, 2.4vw, 21px); border: 3px solid var(--green); box-shadow: 0 8px 22px rgba(61,26,94,.22); text-align: center; }
+    .everything-link:hover { filter: brightness(1.08); }
+    .everything-link:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -61,6 +64,8 @@
     <h1>Dog Gone Classy &amp; Thriller Miller Racing #46</h1>
   </header>
   <main>
+    <a class="everything-link" href="everything/">Everything we've made for you →</a>
+
 
     <!-- ===================== DOG GONE CLASSY ===================== -->
     <section class="section" id="dog-gone-classy" aria-labelledby="dgc-title">
